@@ -21,6 +21,8 @@ cask "quietsnow" do
                    args: ["-cr", "#{appdir}/QuietSnow.app"]
   end
 
+  uninstall quit: "local.quietsnow.QuietSnow"
+
   zap trash: [
     "~/Library/Application Support/QuietSnow",
     "~/Library/Preferences/local.quietsnow.QuietSnow.plist",
