@@ -1,6 +1,6 @@
 cask "quietsnow" do
-  version "1.0.1"
-  sha256 "26d646a6182ff0f013d7b119b4851093cf1124a8df153a9e8d89818e6b629511"
+  version "1.0.2"
+  sha256 "a1118af9dd5a92c93d87640af4dbfe9aa78eb7f1a3efdc8e270478f9206a1a39"
 
   url "https://github.com/Sawtone/QuietSnow/releases/download/v#{version}/QuietSnow-v#{version}.dmg"
   name "QuietSnow"
